@@ -1,0 +1,12 @@
+# your builds stay on your machine
+*.3mf
+*.glb
+*.stl
+*.gcode
+out/
+build/
+__pycache__/
+*.pyc
+.venv/
+venv/
+.env
